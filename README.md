@@ -50,6 +50,8 @@ Details: [assetfeed.com/ai-content-detector](https://assetfeed.com/ai-content-de
 }
 ```
 
+**Gemini CLI:** `gemini extensions install https://github.com/assetfeed/assetfeed-mcp`, then run `/mcp auth assetfeed` to sign in.
+
 After you change the services, reconnect your app so it reloads the tool list.
 
 ## Support
