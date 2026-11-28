@@ -1,0 +1,10 @@
+{
+  "name": "assetfeed",
+  "version": "1.0.0",
+  "description": "Market data, mention counts and AI text detection in one server. Pick services when you connect.",
+  "mcpServers": {
+    "assetfeed": {
+      "httpUrl": "https://api.assetfeed.com/mcp"
+    }
+  }
+}
