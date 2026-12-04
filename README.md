@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="AssetFeed" width="96" align="right">
 
-One hosted (remote) MCP server from [AssetFeed](https://assetfeed.com) at `https://api.assetfeed.com/mcp`. There is nothing to install: point your MCP client at the URL and sign in. When you sign in, you choose which AssetFeed services your account uses. The choice covers every connection and API key on the account, and you can change it later on [assetfeed.com/api-keys](https://assetfeed.com/api-keys). Sign in with OAuth or use an API key. Every plan can connect.
+One hosted (remote) MCP server from [AssetFeed](https://assetfeed.com?utm_source=assetfeed-mcp&utm_medium=readme) at `https://api.assetfeed.com/mcp`. There is nothing to install: point your MCP client at the URL and sign in. When you sign in, you choose which AssetFeed services your account uses. The choice covers every connection and API key on the account, and you can change it later on [assetfeed.com/api-keys](https://assetfeed.com/api-keys?utm_source=assetfeed-mcp&utm_medium=readme). Sign in with OAuth or use an API key. Every plan can connect.
 
 | Service | Tools |
 |---|---|
@@ -21,7 +21,7 @@ The market data service gives your AI app read-only access to how often assets c
 
 [![AssetFeed MCP connector](https://glama.ai/mcp/connectors/com.assetfeed/market-data/badges/score.svg)](https://glama.ai/mcp/connectors/com.assetfeed/market-data)
 
-Details: [assetfeed.com/mcp](https://assetfeed.com/mcp)
+Details: [assetfeed.com/mcp](https://assetfeed.com/mcp?utm_source=assetfeed-mcp&utm_medium=readme)
 
 ## AI text detection
 
@@ -29,15 +29,15 @@ Check an English text or a page address for AI-written passages from Claude, Cha
 
 `detect_ai_text` takes pasted text and shows how much of it reads as AI-written, passage by passage. `detect_ai_url` fetches a public web page by its address and checks the text it finds. Ask in plain language, for example "Is this draft written by AI?", and your assistant calls the tool for you. It works on English text of about 50 to 30,000 words; other languages and very short texts are not checked. No detector is right every time, and formal or heavily edited human writing can be flagged, so read the marked passages yourself. Each tool call uses AssetFeed credits.
 
-Details: [assetfeed.com/ai-content-detector](https://assetfeed.com/ai-content-detector)
+Details: [assetfeed.com/ai-content-detector](https://assetfeed.com/ai-content-detector?utm_source=assetfeed-mcp&utm_medium=readme)
 
 ## Connect
 
-**Claude (web, desktop, mobile, Claude Code):** open [assetfeed.com/mcp](https://assetfeed.com/mcp) and use the Claude one-click setup, or add the server URL as a custom connector and sign in with your AssetFeed account. Tick the services you want on the sign-in screen; this sets them for your whole account.
+**Claude (web, desktop, mobile, Claude Code):** open [assetfeed.com/mcp](https://assetfeed.com/mcp?utm_source=assetfeed-mcp&utm_medium=readme) and use the Claude one-click setup, or add the server URL as a custom connector and sign in with your AssetFeed account. Tick the services you want on the sign-in screen; this sets them for your whole account.
 
 **ChatGPT (web):** Plugins → + → Add custom MCP server, name it AssetFeed, paste the server URL, choose OAuth and sign in with your AssetFeed account. Works on Business, Enterprise and Edu plans, and Pro with read-only access. An admin may need to allow the server first. It can't be added in the phone app.
 
-**Cursor and VS Code:** one-click setup is on [assetfeed.com/mcp](https://assetfeed.com/mcp). Other clients without sign-in can use an API key from [assetfeed.com/api-keys](https://assetfeed.com/api-keys) sent as a Bearer header. The key uses the services chosen for your account on the same page:
+**Cursor and VS Code:** one-click setup is on [assetfeed.com/mcp](https://assetfeed.com/mcp?utm_source=assetfeed-mcp&utm_medium=readme). Other clients without sign-in can use an API key from [assetfeed.com/api-keys](https://assetfeed.com/api-keys?utm_source=assetfeed-mcp&utm_medium=readme) sent as a Bearer header. The key uses the services chosen for your account on the same page:
 
 ```json
 {
@@ -56,4 +56,4 @@ After you change the services, reconnect your app so it reloads the tool list.
 
 ## Support
 
-Questions and problems: [assetfeed.com/contacts](https://assetfeed.com/contacts).
+Questions and problems: [assetfeed.com/contacts](https://assetfeed.com/contacts?utm_source=assetfeed-mcp&utm_medium=readme).
